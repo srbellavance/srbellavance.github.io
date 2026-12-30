@@ -1,7 +1,7 @@
 ---
 title: "Reconsidering listener evaluations of creaky voice"
 collection: publications
-permalink: /publication/Bellavance_etal2024_vowel-nasalization-does-not-cue-ambisyllabicity-in-american-english-nasals-evidence-from-nasometry
+permalink: /publication/bellavance-levi-2026-reconsidering-listener-evaluations-of-creaky-voice
 date: 2026-07-08
 venue: 'Language and Speech'
 paperurl: '/files/published_papers/bellavance-levi-2026-reconsidering-listener-evaluations-of-creaky-voice.pdf'

@@ -34,13 +34,13 @@ author:
 
   # Academic websites
   arxiv            : # URL - Update with the correct link to your profile
-  googlescholar    : "https://scholar.google.com/citations?user=lmrDCc0AAAAJ&hl=en"
+  googlescholar    : "https://scholar.google.com/citations?hl=en&user=lmrDCc0AAAAJ&view_op=list_works&sortby=pubdate"
   impactstory      : # URL
-  orcid            : "https://orcid.org/my-orcid?orcid=0000-0002-6474-0521"
+  orcid            : "https://orcid.org/0000-0002-6474-0521"
   semantic         : # URL
   pubmed           : # "https://www.ncbi.nlm.nih.gov/pubmed/?term=john+snow"
   researchgate     : # URL
-  osf              : "https://osf.io/gzmeq"
+  osf              : "https://osf.io/gzmeq/"
 
   # Repositories and software development
   bitbucket        : # Username - Update with your username on the site
